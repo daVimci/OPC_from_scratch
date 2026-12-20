@@ -14,6 +14,13 @@ in CI on Python 3.10 / 3.11 / 3.12.
 ![Method comparison](docs/images/method_comparison.png)
 
 
+## Installation
+
+```
+git clone https://github.com/USERNAME/litho-opc.git
+cd litho-opc
+pip install -e ".[dev]"
+```
 
 ## Running
 
